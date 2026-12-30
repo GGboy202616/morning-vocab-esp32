@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+server/data/vocab.db*
+server/_admin_check.js
+*.tmp
+server/data/_*.db*
+server/data/_*.log
+.venv/
+venv/
+.idea/
+.vscode/
